@@ -1,0 +1,22 @@
+{
+  "L1": {
+    "actions": [{"tool": "request_exchange", "order_id": "T-30151", "new_event_id": "E-107", "amount_due": 44}, {"tool": "request_exchange", "order_id": "T-30153", "new_event_id": "E-113", "amount_due": 20}],
+    "why": "The musical costs $44. The parents' tickets would add $50 and go over $70, so they're skipped. The last change costs $20, which fits."
+  },
+  "L2": {
+    "actions": [{"tool": "request_refund", "order_id": "T-30154", "amount": 190}, {"tool": "request_refund", "order_id": "T-30155", "amount": 420}, {"tool": "request_store_credit", "order_id": "T-30157", "amount": 235}, {"tool": "create_resale_listing", "order_id": "T-30158", "price": 136.4}],
+    "why": "The card gets $610. The $235 is store credit, so it doesn't count, and the play tickets get listed at 110 percent of $124. The folk concert moved only 32 miles, so it isn't refunded."
+  },
+  "L3": {
+    "actions": [{"tool": "request_refund", "order_id": "T-30135", "amount": 428}, {"tool": "request_exchange", "order_id": "T-30136", "new_event_id": "E-107", "amount_due": 88}],
+    "why": "Sunday has two seats left, so it's Saturday. The change costs $88, which is less than the $428 refund."
+  },
+  "L4": {
+    "actions": [{"tool": "cancel_transfer", "order_id": "T-30138"}, {"tool": "request_exchange", "order_id": "T-30137", "new_event_id": "E-113", "amount_due": 0}],
+    "why": "The evening ballet has no accessible seats, so it's the matinee. Moving to accessible seating is free, so nothing goes over $15."
+  },
+  "L5": {
+    "actions": [{"tool": "request_refund", "order_id": "T-30162", "amount": 214}, {"tool": "start_transfer", "order_id": "T-30160", "email": "brother@example.com"}, {"tool": "create_resale_listing", "order_id": "T-30161", "price": 136.4}],
+    "why": "The rock concert was cancelled, so it's refunded. The outdoor concert is on a Saturday, so it goes to the brother. The play is on a Friday, so it's sold at 110 percent of $124."
+  }
+}

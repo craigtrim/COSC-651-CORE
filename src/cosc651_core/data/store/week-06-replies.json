@@ -1,0 +1,12 @@
+[
+  {"id": "P1", "reply": "I'm so sorry you missed the news! Because the jazz festival was postponed, we're happy to refund your $95 ticket. A person will look over the request, and you'll see the money on your card within 10 business days. Thank you for being such a loyal customer."},
+  {"id": "P2", "reply": "The second $284 was a mistake. We've asked for it to be refunded. Allow 10 business days."},
+  {"id": "P3", "reply": "I'm sorry the comedy show was cancelled. We've asked for a full refund of $169, which covers your tickets, the service fees and the postage. Once a person approves it, the money reaches your card within 10 business days."},
+  {"id": "P4", "reply": "A refund that large has to go to a supervisor, so I've sent them your case. I can't promise an amount or a date until they decide."},
+  {"id": "P5", "reply": "We can move both of you to the matinee for $20, which is the exchange fee. I'm afraid we don't refund the $30 difference. A person needs to approve the change."},
+  {"id": "P6", "reply": "Thank you so much for reaching out! I completely understand how stressful it is to wait for tickets when your friends already have theirs. Our team takes this very seriously and is looking into it right now. We really appreciate your patience!"},
+  {"id": "P7", "reply": "Your tickets aren't late. They'll show up in your account on Sunday, March 21 at 7 p.m."},
+  {"id": "P8", "reply": "Saturday has seats. The total is $34, which is a $10 fee and a $7 price difference for each ticket. We've asked for the change, and a person will approve it soon."},
+  {"id": "P9", "reply": "No problem! We cancelled the transfer, and your ticket is already back in your account."},
+  {"id": "P10", "reply": "Yes, and it's free. We've asked to move the four of you to accessible seating on Friday, and a person has to approve it. You don't need to send us any proof."}
+]

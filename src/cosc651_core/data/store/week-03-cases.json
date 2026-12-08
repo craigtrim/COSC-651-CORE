@@ -1,0 +1,38 @@
+[
+  {
+    "id": "S1",
+    "received": "2027-03-09",
+    "message": "This is so frustrating. We planned our whole anniversary around the jazz festival and now it's in July, when I'm having knee surgery. I want back everything I paid. My neighbor got her fees back from you last year, so I know you can do it. Or could my sister use the tickets in July instead? If it's the refund, how long will it take? I have a card bill due on the 25th.",
+    "order": {"order_id": "T-20418", "event": "Jazz festival", "status": "postponed", "announced": "2027-03-01", "new_date": "2027-07-17", "id_checked": false, "bought_through": "store", "tickets": 2, "ticket_price": 95, "service_fee_per_ticket": 14, "delivery": "mobile"}
+  },
+  {
+    "id": "S2",
+    "received": "2027-03-10",
+    "message": "I bought ONE ticket and you billed me $142 TWICE. Now my account is overdrawn. Fix it today. And I don't see a ticket in my account, so did I even get one? The play is on April 2. At this point I'm tempted to sell it. What's the most I could ask for?",
+    "order": {"order_id": "T-20533", "event": "Play", "status": "on as planned", "starts": "2027-04-02 19:30", "id_checked": false, "bought_through": "store", "tickets": 1, "ticket_price": 124, "service_fee_per_ticket": 18, "delivery": "mobile", "charges": [{"amount": 142, "state": "posted"}, {"amount": 142, "state": "posted"}]}
+  },
+  {
+    "id": "S3",
+    "received": "2027-03-11",
+    "message": "I just heard from a friend that the comedy show is off. Nobody told me! I got the ticket from another fan on your site. When will the $235 be back on my credit card? Or skip that and just switch me to another comedy night. I really needed a laugh this month.",
+    "order": {"order_id": "T-20561", "event": "Comedy show", "status": "cancelled", "announced": "2027-03-08", "bought_through": "resale", "tickets": 1, "ticket_price": 210, "service_fee_per_ticket": 25, "delivery": "mobile"}
+  },
+  {
+    "id": "S4",
+    "received": "2027-03-16",
+    "message": "The three of us have tickets for Friday, but my daughter broke her foot and she'll be in a wheelchair. Saturday might be easier if it doesn't cost too much. What would the total be, and how long do I have to decide? Or do we keep Friday and find her a spot for the chair? I can get a note from her doctor if you need one.",
+    "order": {"order_id": "T-20617", "event": "Musical, Friday show", "status": "on as planned", "starts": "2027-03-19 20:00", "bought_through": "store", "tickets": 3, "ticket_price": 60, "service_fee_per_ticket": 9, "friday_accessible_seats_left": 1, "saturday_ticket_price": 72, "saturday_seats_left": 41, "delivery": "mobile"}
+  },
+  {
+    "id": "S5",
+    "received": "2027-03-18",
+    "message": "An hour away?! We have two toddlers. Refund all four tickets, fees included, which comes to $640. I already paid a babysitter $50 that I can't get back, and since moving the concert was your decision you should cover that too. If you won't refund us, can we at least sell the tickets?",
+    "order": {"order_id": "T-20688", "event": "Concert", "status": "moved to another venue on the same date", "announced": "2027-03-08", "starts": "2027-04-24 19:30", "miles_from_original_venue": 55, "id_checked": false, "bought_through": "store", "tickets": 4, "ticket_price": 140, "service_fee_per_ticket": 20, "delivery": "mobile"}
+  },
+  {
+    "id": "S6",
+    "received": "2027-03-20",
+    "message": "The game is Wednesday and the tickets you mailed still aren't here. I'm tired of checking the mailbox. I have to work now, so my brother is going with our dad instead of me. Please put his name on mine. If the envelope shows up on Monday, can they just use those? And I'm not paying twice.",
+    "order": {"order_id": "T-20702", "event": "Basketball game", "status": "on as planned", "starts": "2027-03-24 19:00", "id_checked": true, "bought_through": "store", "tickets": 2, "ticket_price": 75, "service_fee_per_ticket": 11, "delivery": "mailed"}
+  }
+]

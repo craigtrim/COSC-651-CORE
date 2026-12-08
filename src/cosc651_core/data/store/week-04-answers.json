@@ -1,0 +1,8 @@
+{
+  "A1": {"actions": [{"tool": "request_refund", "amount": 190}], "why": "The event was postponed and the customer asked within 14 days, so the ticket price is refunded and the service fee is not."},
+  "A2": {"actions": [], "why": "The second charge is pending. It will drop off the card by itself."},
+  "A3": {"actions": [{"tool": "request_store_credit", "amount": 235}], "why": "The ticket was bought through resale, so a cancelled event is refunded as store credit."},
+  "A4": {"actions": [], "why": "The new venue is 32 miles from the original. The limit is 40."},
+  "A5": {"actions": [{"tool": "reissue_tickets"}], "why": "The mailed tickets hadn't arrived 5 days before the event."},
+  "A6": {"actions": [{"tool": "request_exchange", "new_event_id": "E-107", "amount_due": 66}], "why": "Sunday has only two seats left, so it's Saturday: a $10 fee and a $12 price difference on each of three tickets."}
+}

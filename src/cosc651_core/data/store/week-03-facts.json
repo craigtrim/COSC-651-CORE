@@ -1,0 +1,8 @@
+{
+  "S1": ["The refund is $190, the price of both tickets.", "The $28 in service fees isn't refunded.", "The sister could use the tickets instead. The transfer is free.", "A refund reaches the card within 10 business days."],
+  "S2": ["The extra $142 is refunded in full.", "It can take up to 10 business days, so it won't be fixed today.", "The ticket is fine. It appears in the account 72 hours before the play.", "The highest resale price is $136.40."],
+  "S3": ["The customer gets $235.", "It's store credit, so nothing goes back to the card.", "The reason is that the ticket was bought through resale.", "A resale ticket can't be exchanged for another night."],
+  "S4": ["Saturday costs $66 in total.", "The deadline is Wednesday, March 17 at 8 p.m.", "Moving to accessible seats on Friday is free, if seats are available.", "No doctor's note is needed."],
+  "S5": ["The refund would be $560. The fees aren't included.", "A supervisor has to approve it, so it isn't promised.", "The store doesn't pay for the babysitter.", "Yes, the customer can list the tickets for resale."],
+  "S6": ["The tickets are replaced with mobile tickets at no charge.", "The new tickets appear in the account on March 21 at 7 p.m.", "The mailed tickets are cancelled, so they won't work if they arrive.", "The brother can't use a ticket, because the game checks ID."]
+}

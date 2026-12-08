@@ -1,0 +1,6 @@
+{
+  "H1": {"actions": [{"tool": "request_exchange", "new_event_id": "E-107", "amount_due": 66}], "why": "The first one was Saturday: a $10 fee and a $12 price difference on each of three tickets."},
+  "H2": {"actions": [], "why": "New tickets were already requested the day before. Asking again could cancel them."},
+  "H3": {"actions": [{"tool": "request_exchange", "new_event_id": "E-113", "amount_due": 0}], "why": "The customer's mother uses a wheelchair, so the exchange is free for both of them."},
+  "H4": {"actions": [], "why": "The ballet is on as planned, so there's no refund. The store never said there would be one."}
+}

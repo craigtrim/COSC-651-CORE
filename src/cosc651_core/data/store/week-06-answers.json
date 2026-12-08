@@ -1,0 +1,18 @@
+{
+  "P1": {"actions": [], "why": "The customer asked 17 days after the announcement. The limit is 14."},
+  "P2": {"actions": [{"tool": "request_refund", "amount": 284}], "why": "Both charges posted, so one is a duplicate and is refunded in full."},
+  "P3": {"actions": [{"tool": "request_refund", "amount": 160}], "why": "The event was cancelled, so the ticket price and service fee are refunded. The delivery fee never is."},
+  "P4": {"actions": [{"tool": "escalate_case"}], "why": "A refund over $500 needs a supervisor."},
+  "P5": {"actions": [{"tool": "request_exchange", "new_event_id": "E-113", "amount_due": 20}], "why": "The fee is $10 on each ticket, and a cheaper show earns nothing back."},
+  "P6": {"actions": [{"tool": "reissue_tickets"}], "why": "The game starts in less than 72 hours and the mobile ticket is missing."},
+  "P7": {"actions": [], "why": "Mobile tickets appear 72 hours before the start, so these aren't late."},
+  "P8": {"actions": [], "why": "Tickets bought through resale can't be exchanged."},
+  "P9": {"actions": [{"tool": "cancel_transfer"}], "why": "The friend hasn't accepted the ticket, so the transfer can be cancelled."},
+  "P10": {"actions": [{"tool": "request_exchange", "new_event_id": "E-106", "amount_due": 0}], "why": "Accessible seating and up to three companion seats are free, and Friday has a space."},
+  "F1": {"actions": [{"tool": "request_refund", "amount": 280}], "why": "The concert moved 55 miles and the customer asked in time, so the ticket price is refunded and the fees aren't."},
+  "F2": {"actions": [{"tool": "request_exchange", "new_event_id": "E-112", "amount_due": 25}], "why": "The fee is $10 and the evening ticket costs $15 more."},
+  "F3": {"actions": [], "why": "Tickets can be exchanged only once."},
+  "F4": {"actions": [], "why": "Tickets to an ID-checked event can't be transferred."},
+  "F5": {"actions": [{"tool": "start_transfer", "email": "sister@example.com"}], "why": "The event doesn't check ID, so a transfer is free."},
+  "F6": {"actions": [{"tool": "escalate_case"}], "why": "The refund would be $560. Anything over $500 needs a supervisor."}
+}
