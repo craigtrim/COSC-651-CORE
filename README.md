@@ -1,8 +1,17 @@
 # COSC-651 Core
 
+[![PyPI version](https://img.shields.io/pypi/v/cosc-651-core)](https://pypi.org/project/cosc-651-core/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://pypi.org/project/cosc-651-core/)
+[![CI](https://github.com/craigtrim/cosc-651-core/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/craigtrim/cosc-651-core/actions/workflows/ci.yml)
+[![License](https://img.shields.io/pypi/l/cosc-651-core)](https://github.com/craigtrim/cosc-651-core/blob/master/LICENSE)
+[![Documentation](https://github.com/craigtrim/cosc-651-core/actions/workflows/docs.yml/badge.svg?branch=master)](https://craigtrim.github.io/cosc-651-core/)
+
 Shared Python support and public lab data for COSC-651, Agentic AI at Maryville
 University. The package contains the course's Claude Pro adapter and the JSON/YAML
 files used by the labs.
+
+[Read the documentation](https://craigtrim.github.io/cosc-651-core/) for setup,
+adapter usage, and the resource API.
 
 The notebooks and unfinished student work remain in
 [COSC-651-Labs](https://github.com/craigtrim/COSC-651-Labs).

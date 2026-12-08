@@ -1,0 +1,19 @@
+site_name: COSC-651 Core
+site_description: Python support and public lab data for COSC-651.
+site_author: Craig Trim
+site_url: https://craigtrim.github.io/cosc-651-core/
+repo_url: https://github.com/craigtrim/cosc-651-core
+repo_name: GitHub
+edit_uri: blob/master/docs/
+
+theme:
+  name: readthedocs
+
+plugins:
+  - search
+
+nav:
+  - Getting started: index.md
+  - Claude Pro adapter: claude-pro.md
+  - Course data: data.md
+  - Development: development.md

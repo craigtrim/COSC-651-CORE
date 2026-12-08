@@ -35,6 +35,7 @@ dev = [
 
 [project.urls]
 Homepage = "https://github.com/craigtrim/cosc-651-core"
+Documentation = "https://craigtrim.github.io/cosc-651-core/"
 Repository = "https://github.com/craigtrim/cosc-651-core"
 Issues = "https://github.com/craigtrim/cosc-651-core/issues"
 
@@ -45,6 +46,9 @@ packages = ["src/cosc651_core"]
 include = [
     "/src",
     "/tests",
+    "/docs",
+    "/requirements/docs.txt",
+    "/mkdocs.yml",
     "/README.md",
     "/CHANGELOG.md",
     "/LICENSE",
