@@ -21,9 +21,7 @@ jobs:
           - python-version: "3.11"
             dependencies: minimum
     env:
-      PIP_CACHE_DIR: ${{ runner.temp }}/pip-cache
       PYTHONDONTWRITEBYTECODE: "1"
-      RUFF_CACHE_DIR: ${{ runner.temp }}/ruff-cache
     steps:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -31,6 +29,10 @@ jobs:
         uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: ${{ matrix.python-version }}
+      - name: Keep caches in runner temporary storage
+        run: |
+          echo "PIP_CACHE_DIR=$RUNNER_TEMP/pip-cache" >> "$GITHUB_ENV"
+          echo "RUFF_CACHE_DIR=$RUNNER_TEMP/ruff-cache" >> "$GITHUB_ENV"
       - name: Install development dependencies
         run: python -m pip install -e ".[dev]"
       - name: Install minimum runtime dependencies
