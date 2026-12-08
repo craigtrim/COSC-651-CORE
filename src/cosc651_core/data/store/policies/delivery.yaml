@@ -1,0 +1,6 @@
+title: Ticket delivery
+status: current
+rules:
+  - "Mobile tickets appear in the customer's account 72 hours before the event starts."
+  - "If mobile tickets are missing less than 72 hours before the start, reissue them at no charge."
+  - "Mailed tickets that do not arrive 5 days before the event are cancelled and reissued as mobile tickets at no charge."

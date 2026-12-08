@@ -1,0 +1,6 @@
+title: Billing
+status: current
+rules:
+  - "A duplicate charge is refunded in full, including every fee, with no deadline."
+  - "A pending charge is not a duplicate. It drops off the customer's card within 7 days."
+  - "Refunds go back to the original card within 10 business days."

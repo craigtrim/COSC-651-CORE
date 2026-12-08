@@ -1,0 +1,7 @@
+title: Resale
+status: current
+rules:
+  - "A customer may list a ticket for resale until 4 hours before the event starts."
+  - "The highest listing price is 110 percent of the original ticket price, not counting fees."
+  - "When the ticket sells, the store keeps 10 percent of the sale price and pays the customer the rest."
+  - "A ticket that has been transferred or exchanged cannot be listed."

@@ -1,0 +1,9 @@
+title: Refunds
+status: current
+rules:
+  - "Cancelled event: refund the ticket price and the service fee. The delivery fee is never refunded."
+  - "Postponed event: tickets stay valid for the new date. Refund the ticket price only, and only if the customer asks within 14 days of the announcement."
+  - "Event moved to another venue on the same date: refund the ticket price only, and only if the new venue is more than 40 miles from the original and the customer asks within 14 days of the announcement."
+  - "Event going ahead as planned: no refund. Suggest listing the tickets for resale."
+  - "Tickets bought through resale: refund only if the event is cancelled, and only as store credit."
+  - "A refund over $500 on one order needs a supervisor. Escalate it and do not promise it."

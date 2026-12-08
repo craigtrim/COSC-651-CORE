@@ -1,0 +1,5 @@
+title: Weather
+status: current
+rules:
+  - "Only the event organizer can cancel or postpone an event for weather. A forecast is not a cancellation."
+  - "An event that starts late or ends early because of weather counts as going ahead as planned."

@@ -1,0 +1,6 @@
+title: Transfers
+status: current
+rules:
+  - "A customer may transfer a ticket to another person for free until the event starts."
+  - "A transfer is final once the other person accepts it. Until then the customer can cancel it."
+  - "Tickets to an ID-checked event cannot be transferred."
