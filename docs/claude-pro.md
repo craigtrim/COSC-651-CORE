@@ -5,11 +5,13 @@ LangChain chat message.
 
 ## Install and prepare
 
-Install version `0.1.0`:
+Install the latest release:
 
 ```bash
-python -m pip install cosc-651-core==0.1.0
+python -m pip install --upgrade cosc-651-core
 ```
+
+Rerun this command to get the latest release.
 
 Claude Code must already be installed and authenticated. Follow the official
 [Claude Code setup instructions](https://code.claude.com/docs/en/setup).

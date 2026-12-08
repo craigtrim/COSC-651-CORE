@@ -5,18 +5,18 @@ in COSC-651, Agentic AI at Maryville University. Install it to access that share
 code and data without downloading individual files into your working directory.
 
 The notebooks and student work live in
-[COSC-651-Labs](https://github.com/craigtrim/COSC-651-Labs). This documentation
-describes package version **0.1.0**.
+[COSC-651-Labs](https://github.com/craigtrim/COSC-651-Labs).
 
 ## Install
 
 Use Python 3.11 or later in your Python environment:
 
 ```bash
-python -m pip install cosc-651-core==0.1.0
+python -m pip install --upgrade cosc-651-core
 ```
 
-The distribution name is `cosc-651-core`. Import it as `cosc651_core`.
+Rerun this command to get the latest release. The distribution name is
+`cosc-651-core`. Import it as `cosc651_core`.
 
 ## Read a bundled policy
 
@@ -52,8 +52,8 @@ authentication, model selection, and tool use.
 
 ## Package versions
 
-Pin the package version used by your lab. Each release keeps its adapter and
-bundled data together. The
+Use the latest release for your lab. Each release keeps its adapter and bundled
+data together. The
 [changelog](https://github.com/craigtrim/cosc-651-core/blob/master/CHANGELOG.md)
 records package changes; the
 [PyPI project](https://pypi.org/project/cosc-651-core/) lists published versions.

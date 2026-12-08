@@ -24,11 +24,10 @@ The initial adapter and data were extracted from
 Use Python 3.11 or later:
 
 ```bash
-python -m pip install cosc-651-core==0.1.0
+python -m pip install --upgrade cosc-651-core
 ```
 
-Pin the package version for a course run so its code and bundled data stay
-together. An upgrade is an explicit change to that version.
+Run this command again to get the latest release of the adapter and bundled data.
 
 ## Use the Claude Pro adapter
 
