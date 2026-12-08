@@ -79,13 +79,10 @@ tools = {read_date_policy.name: read_date_policy}
 model = course_chat_model().bind_tools(list(tools.values()))
 
 messages = [
-    HumanMessage(
-        "Read the date policy and state which date formats an import accepts."
-    )
+    HumanMessage("Read the date policy and state which date formats an import accepts.")
 ]
 
 for _ in range(3):
-
     reply = model.invoke(messages)
     messages.append(reply)
 
