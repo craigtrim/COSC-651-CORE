@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cosc-651-core"
+version = "0.1.0"
+description = "Shared Python support and public lab data for COSC-651."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Craig Trim", email = "craigtrim@gmail.com" }]
+keywords = ["cosc-651", "education", "langchain", "claude"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Typing :: Typed",
+]
+dependencies = [
+    "langchain-core>=1.0,<2",
+    "PyYAML>=6.0.2,<7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "build>=1.2",
+    "pytest>=8",
+    "ruff>=0.11",
+    "twine>=6",
+]
+
+[project.urls]
+Homepage = "https://github.com/craigtrim/cosc-651-core"
+Repository = "https://github.com/craigtrim/cosc-651-core"
+Issues = "https://github.com/craigtrim/cosc-651-core/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cosc651_core"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/tests",
+    "/README.md",
+    "/CHANGELOG.md",
+    "/LICENSE",
+    "/pyproject.toml",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP"]
