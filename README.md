@@ -2,15 +2,15 @@
 
 [![PyPI version](https://img.shields.io/pypi/v/cosc-651-core)](https://pypi.org/project/cosc-651-core/)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://pypi.org/project/cosc-651-core/)
-[![CI](https://github.com/craigtrim/cosc-651-core/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/craigtrim/cosc-651-core/actions/workflows/ci.yml)
-[![License](https://img.shields.io/pypi/l/cosc-651-core)](https://github.com/craigtrim/cosc-651-core/blob/master/LICENSE)
-[![Documentation](https://github.com/craigtrim/cosc-651-core/actions/workflows/docs.yml/badge.svg?branch=master)](https://craigtrim.github.io/cosc-651-core/)
+[![CI](https://github.com/craigtrim/COSC-651-CORE/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/craigtrim/COSC-651-CORE/actions/workflows/ci.yml)
+[![License](https://img.shields.io/pypi/l/cosc-651-core)](https://github.com/craigtrim/COSC-651-CORE/blob/master/LICENSE)
+[![Documentation](https://github.com/craigtrim/COSC-651-CORE/actions/workflows/docs.yml/badge.svg?branch=master)](https://craigtrim.github.io/COSC-651-CORE/)
 
 Shared Python support and public lab data for COSC-651, Agentic AI at Maryville
 University. The package contains the course's Claude Pro adapter and the JSON/YAML
 files used by the labs.
 
-[Read the documentation](https://craigtrim.github.io/cosc-651-core/) for setup,
+[Read the documentation](https://craigtrim.github.io/COSC-651-CORE/) for setup,
 adapter usage, and the resource API.
 
 The notebooks and unfinished student work remain in
@@ -99,6 +99,6 @@ python -m build
 The tests run offline and make no Claude requests. Release checks also install
 the built wheel outside the checkout and inspect its bundled resources.
 
-See [CHANGELOG.md](https://github.com/craigtrim/cosc-651-core/blob/master/CHANGELOG.md)
+See [CHANGELOG.md](https://github.com/craigtrim/COSC-651-CORE/blob/master/CHANGELOG.md)
 for changes. The package is released under the
-[MIT license](https://github.com/craigtrim/cosc-651-core/blob/master/LICENSE).
+[MIT license](https://github.com/craigtrim/COSC-651-CORE/blob/master/LICENSE).

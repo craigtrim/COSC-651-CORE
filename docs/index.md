@@ -54,6 +54,6 @@ authentication, model selection, and tool use.
 
 Use the latest release for your lab. Each release keeps its adapter and bundled
 data together. The
-[changelog](https://github.com/craigtrim/cosc-651-core/blob/master/CHANGELOG.md)
+[changelog](https://github.com/craigtrim/COSC-651-CORE/blob/master/CHANGELOG.md)
 records package changes; the
 [PyPI project](https://pypi.org/project/cosc-651-core/) lists published versions.

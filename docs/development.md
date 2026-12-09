@@ -1,6 +1,6 @@
 # Development
 
-Clone the [repository](https://github.com/craigtrim/cosc-651-core) and activate a
+Clone the [repository](https://github.com/craigtrim/COSC-651-CORE) and activate a
 Python 3.11 or later virtual environment. Install the package and development
 tools from the checkout:
 

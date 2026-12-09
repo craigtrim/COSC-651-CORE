@@ -34,10 +34,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/craigtrim/cosc-651-core"
-Documentation = "https://craigtrim.github.io/cosc-651-core/"
-Repository = "https://github.com/craigtrim/cosc-651-core"
-Issues = "https://github.com/craigtrim/cosc-651-core/issues"
+Homepage = "https://github.com/craigtrim/COSC-651-CORE"
+Documentation = "https://craigtrim.github.io/COSC-651-CORE/"
+Repository = "https://github.com/craigtrim/COSC-651-CORE"
+Issues = "https://github.com/craigtrim/COSC-651-CORE/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/cosc651_core"]
