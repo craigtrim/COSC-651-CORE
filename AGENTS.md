@@ -4,6 +4,14 @@ This repository owns the course-specific Python support package and selected
 public lab data. The notebooks and unfinished student implementations remain in
 the separate COSC-651-Labs repository.
 
+## Local repository relationships
+
+Craig's checkout is `D:\git\cosc\651\content\core`, origin `https://github.com/craigtrim/COSC-651-CORE.git` (public). Read the parent workspace and course `AGENTS.md` files. The neighboring checkouts are `../labs` for student notebooks and public runtime data, and `../master` for authored course pages and private instructor evidence. The private term record is `../../terms/2027-sp2`.
+
+Bundled store resources live in `src/cosc651_core/data/store/` and match the approved public files in `../labs/data/store/`. Keep intended data changes consistent across those owners. Develop core in its own environment; the master/labs shared environment does not supply this package. These local paths locate source repositories; installed package data must remain independent of their locations.
+
+## Package and release rules
+
 - Keep imports under `cosc651_core` and Python sources under `src/`.
 - Course-package installation instructions must use
   `python -m pip install --upgrade cosc-651-core`, without a version pin.
