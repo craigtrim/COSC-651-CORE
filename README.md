@@ -31,6 +31,20 @@ print(reply.text)
 
 The default model is `sonnet`; pass a model name to `course_chat_model` to choose another. Requests count against your Claude account's usage limits, and installing the package makes none. The adapter exposes LangChain's chat-model interface and passes the course's tool requests through Claude Code, with the same prompts, CLI options and retry behavior as the adapter the labs shipped with.
 
+## Create a token in Colab
+
+<!-- https://github.com/craigtrim/COSC-651-CORE/issues/1 -->
+If you can't run `claude setup-token` in a terminal on your own computer, create the token from a Colab cell instead. Install Claude Code in the notebook first; the optional notebook `week-00/COSC-651-Claude-Token.ipynb` in COSC-651-LABS has every step.
+
+```python
+from cosc651_core import check_token, create_token
+
+token = create_token()
+print(check_token(token))
+```
+
+`create_token()` shows the Claude sign-in link, asks for the code the sign-in page gives you and returns the token without printing or storing it. `check_token()` replies `ready` when the token works. It runs on Linux and macOS, Colab included. See [Create a token in Colab](https://craigtrim.github.io/COSC-651-CORE/setup-token/) for saving the token as a Colab secret.
+
 ## Read course data
 
 Resource names are relative to the package's data directory and work from any working directory:
@@ -52,7 +66,7 @@ with data_file("documents/date-policy.yaml") as path:
     policy_text = path.read_text(encoding="utf-8")
 ```
 
-The bundled files include public cases, policies, reply rules and scoring fixtures. Expected answers belong in evaluation, outside model requests. Archived policies stay available where the labs use them to test policy selection. Colab setup, Claude Code installation, authentication, student implementations and outputs, and private instructor material are not part of this package.
+The bundled files include public cases, policies, reply rules and scoring fixtures. Expected answers belong in evaluation, outside model requests. Archived policies stay available where the labs use them to test policy selection. Colab setup, Claude Code installation, student implementations and outputs, and private instructor material are not part of this package.
 
 ## Develop
 
