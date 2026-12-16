@@ -26,8 +26,12 @@ _ESCAPES = re.compile(
     r"\x1b\][^\x07\x1b]*(?:\x07|\x1b\\)|\x1b\[[0-?]*[ -/]*[@-~]|\x1b[^\[\]]"
 )
 # Matched on the raw output, so a link wrapped in an OSC 8 hyperlink yields its
-# full URL.
-_SIGN_IN_LINK = re.compile(r"https://[^\s\x07\x1b]*oauth/authorize\?[^\s\x07\x1b]+")
+# full URL. The lookahead waits for the character after the link, so a read
+# that ends partway through it doesn't match a cut-off link
+# (https://github.com/craigtrim/COSC-651-CORE/pull/3#issuecomment-7783453234).
+_SIGN_IN_LINK = re.compile(
+    r"https://[^\s\x07\x1b]*oauth/authorize\?[^\s\x07\x1b]+(?=[\s\x07\x1b])"
+)
 _TOKEN = re.compile(r"sk-ant-oat\d+-[A-Za-z0-9_-]+")
 _TOKEN_SHOWN = re.compile(r"export CLAUDE_CODE_OAUTH_TOKEN")
 

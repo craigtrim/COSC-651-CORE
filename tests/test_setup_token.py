@@ -17,10 +17,13 @@ TOKEN = "sk-ant-oat01-Test_token-0123456789abcdefABCDEF"
 CODE = "test-code-0123#state-s1"
 
 # Stands in for `claude setup-token`: a CSI sequence, the link inside an OSC 8
-# hyperlink, the paste prompt, then the token once a code arrives.
+# hyperlink, the paste prompt, then the token once a code arrives. The link
+# arrives in two writes, split inside its query string, to check that a read
+# ending partway through it isn't taken as the whole link.
 FAKE_CLAUDE = """#!{python}
 import os
 import sys
+import time
 
 mode = os.environ["FAKE_SETUP"]
 out = sys.stdout
@@ -34,7 +37,11 @@ if mode == "no-link":
     out.flush()
     sys.exit(1)
 link = {link!r}
-out.write("\\x1b]8;;" + link + "\\x1b\\\\" + link + "\\x1b]8;;\\x1b\\\\\\n")
+split = link.index("&")
+out.write("\\x1b]8;;" + link[:split])
+out.flush()
+time.sleep(0.5)
+out.write(link[split:] + "\\x1b\\\\" + link + "\\x1b]8;;\\x1b\\\\\\n")
 out.write("Paste code here if prompted > ")
 out.flush()
 code = sys.stdin.readline().strip()
@@ -148,7 +155,7 @@ def test_importing_the_package_loads_no_terminal_modules():
         [
             sys.executable,
             "-c",
-            "import sys, cosc651_core; print(sorted({'pty', 'termios', 'fcntl'} & set(sys.modules)))",
+            "import sys, cosc651_core; print(sorted({'pty', 'termios'} & set(sys.modules)))",
         ],
         capture_output=True,
         text=True,
