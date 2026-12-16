@@ -20,6 +20,7 @@ Bundled store resources live in `src/cosc651_core/data/store/` and match the app
 - Read package data with `importlib.resources`; never assume the checkout exists.
 - Keep public scoring data outside model requests. Keep private instructor
   material, student outputs, credentials, and notebook setup out of releases.
+- `setup_token.py` is the one exception, at Craig's direction (https://github.com/craigtrim/COSC-651-CORE/issues/1): it runs Claude Code's own `claude setup-token` for students without a terminal and returns the token to the caller without printing or storing it.
 - Copy approved course data faithfully. Do not generate or rewrite course prose,
   prompts, policies, cases, or labels during packaging.
 - Keep tests offline. Live Claude calls and changes to the labs need explicit
