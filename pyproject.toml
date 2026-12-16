@@ -4,7 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "cosc-651-core"
-version = "0.1.0"
+# 0.2.0 adds create_token() and check_token(): https://github.com/craigtrim/COSC-651-CORE/issues/1
+version = "0.2.0"
 description = "Shared Python support and public lab data for COSC-651."
 readme = "README.md"
 requires-python = ">=3.11"
