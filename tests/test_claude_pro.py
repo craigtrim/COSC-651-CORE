@@ -305,6 +305,27 @@ def test_cli_uses_isolated_directory_prompt_file_and_pro_environment(
     assert claude_pro.os.environ["ANTHROPIC_API_KEY"] == "test-api-placeholder"
 
 
+# check_token() signs the request in with a token passed as an argument:
+# https://github.com/craigtrim/COSC-651-CORE/issues/1
+def test_cli_signs_in_with_a_token_passed_as_an_argument(monkeypatch):
+    environments = []
+
+    def run(command, **kwargs):
+        environments.append(kwargs["env"])
+        assert "new-token" not in command
+        return subprocess.CompletedProcess(command, 0, '{"result": "ready"}', "")
+
+    monkeypatch.setattr(claude_pro.subprocess, "run", run)
+
+    reply = claude_pro._run_claude("Question", "System", "sonnet", 5, token="new-token")
+
+    assert reply == {"result": "ready"}
+    assert environments[0]["CLAUDE_CODE_OAUTH_TOKEN"] == "new-token"
+    assert environments[0]["COURSE_TEST_SETTING"] == "keep-this-setting"
+    assert not {"ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN"} & environments[0].keys()
+    assert claude_pro.os.environ["CLAUDE_CODE_OAUTH_TOKEN"] == "test-oauth-placeholder"
+
+
 @pytest.mark.parametrize("timeouts", [1, 2])
 def test_cli_retries_one_timeout_then_cleans_up(monkeypatch, timeouts):
     folders = []

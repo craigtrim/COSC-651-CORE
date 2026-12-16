@@ -6,7 +6,9 @@ Claude Pro login. No API key is involved, so requests count against your plan.
 
 On your own computer, install Claude Code and sign in once. In Google Colab,
 store the token printed by `claude setup-token` as a Colab secret named
-CLAUDE_CODE_OAUTH_TOKEN.
+CLAUDE_CODE_OAUTH_TOKEN. Without a terminal, create_token() in setup_token.py
+makes the same token from a notebook cell
+(https://github.com/craigtrim/COSC-651-CORE/issues/1).
 """
 
 from __future__ import annotations
@@ -169,7 +171,14 @@ def _read_reply(text: str) -> tuple[str, list[dict[str, Any]]] | None:
     return None if garbled else (text, [])
 
 
-def _run_claude(prompt: str, system: str, model: str, timeout: float) -> dict[str, Any]:
+def _run_claude(
+    prompt: str,
+    system: str,
+    model: str,
+    timeout: float,
+    *,
+    token: str | None = None,
+) -> dict[str, Any]:
     """Run one `claude -p` request with no built-in tools, settings or saved session."""
     command = [
         shutil.which("claude"),
@@ -190,6 +199,10 @@ def _run_claude(prompt: str, system: str, model: str, timeout: float) -> dict[st
     # Leave out API keys so the request uses your Claude Pro login.
     skip = {"ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "CLAUDECODE"}
     env = {key: value for key, value in os.environ.items() if key not in skip}
+    # check_token() passes a token that isn't saved anywhere yet
+    # (https://github.com/craigtrim/COSC-651-CORE/issues/1).
+    if token is not None:
+        env["CLAUDE_CODE_OAUTH_TOKEN"] = token
 
     with tempfile.TemporaryDirectory() as folder:
         # A file, because a long list of tools is too long for a command line.
