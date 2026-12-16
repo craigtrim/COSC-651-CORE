@@ -1,5 +1,4 @@
-title: Date handling
-status: current
+---
 rules:
   - Imports require an invoice_date on every row.
   - A blank date must be rejected with row-level feedback.
@@ -7,3 +6,5 @@ rules:
   - Accepted explicit formats are YYYY-MM-DD and a configured day-first format.
   - If day and month are ambiguous and the source format is not declared, ask the user for the source date format.
   - Preserve the original data during diagnosis.
+status: current
+title: Date handling
